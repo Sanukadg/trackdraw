@@ -1,0 +1,363 @@
+{
+  "monza": {
+    "source": "it-1922",
+    "name": "Autodromo Nazionale Monza",
+    "shortName": "Monza",
+    "country": "Italy",
+    "difficulty": "easy",
+    "direction": "clockwise",
+    "displayRotationDeg": 0,
+    "start": [
+      9.281223,
+      45.618975
+    ],
+    "corners": [
+      {
+        "name": "Variante del Rettifilo",
+        "s": 0.111,
+        "tol": 0.02
+      },
+      {
+        "name": "Curva Grande",
+        "s": 0.195
+      },
+      {
+        "name": "Variante della Roggia",
+        "s": 0.313
+      },
+      {
+        "name": "Lesmo 1",
+        "s": 0.387
+      },
+      {
+        "name": "Lesmo 2",
+        "s": 0.445
+      },
+      {
+        "name": "Variante Ascari",
+        "s": 0.646,
+        "tol": 0.03
+      },
+      {
+        "name": "Curva Alboreto (Parabolica)",
+        "s": 0.844
+      }
+    ]
+  },
+  "silverstone": {
+    "source": "gb-1948",
+    "name": "Silverstone Circuit",
+    "shortName": "Silverstone",
+    "country": "United Kingdom",
+    "difficulty": "medium",
+    "direction": "clockwise",
+    "displayRotationDeg": 0,
+    "start": [
+      -1.015349,
+      52.07879
+    ],
+    "corners": [
+      {
+        "name": "Abbey",
+        "s": 0.043
+      },
+      {
+        "name": "Farm",
+        "s": 0.133,
+        "tol": 0.01
+      },
+      {
+        "name": "Village",
+        "s": 0.152,
+        "tol": 0.01
+      },
+      {
+        "name": "The Loop",
+        "s": 0.18,
+        "tol": 0.012
+      },
+      {
+        "name": "Aintree",
+        "s": 0.234,
+        "tol": 0.012
+      },
+      {
+        "name": "Brooklands",
+        "s": 0.453,
+        "tol": 0.01
+      },
+      {
+        "name": "Luffield",
+        "s": 0.473,
+        "tol": 0.01
+      },
+      {
+        "name": "Copse",
+        "s": 0.594,
+        "tol": 0.012
+      },
+      {
+        "name": "Maggotts",
+        "s": 0.625,
+        "tol": 0.012
+      },
+      {
+        "name": "Becketts",
+        "s": 0.668,
+        "tol": 0.012
+      },
+      {
+        "name": "Chapel",
+        "s": 0.695,
+        "tol": 0.012
+      },
+      {
+        "name": "Stowe & Vale",
+        "s": 0.871,
+        "tol": 0.02
+      },
+      {
+        "name": "Club",
+        "s": 0.957
+      }
+    ]
+  },
+  "spa": {
+    "source": "be-1925",
+    "name": "Circuit de Spa-Francorchamps",
+    "shortName": "Spa",
+    "country": "Belgium",
+    "difficulty": "medium",
+    "direction": "clockwise",
+    "displayRotationDeg": 0,
+    "start": [
+      5.96502,
+      50.444251
+    ],
+    "corners": [
+      {
+        "name": "La Source",
+        "s": 0.031
+      },
+      {
+        "name": "Eau Rouge–Raidillon",
+        "s": 0.156,
+        "tol": 0.02
+      },
+      {
+        "name": "Les Combes",
+        "s": 0.33,
+        "tol": 0.015
+      },
+      {
+        "name": "Malmedy",
+        "s": 0.359,
+        "tol": 0.008
+      },
+      {
+        "name": "Bruxelles",
+        "s": 0.418
+      },
+      {
+        "name": "Pouhon",
+        "s": 0.527,
+        "tol": 0.02
+      },
+      {
+        "name": "Fagnes",
+        "s": 0.635,
+        "tol": 0.015
+      },
+      {
+        "name": "Stavelot",
+        "s": 0.688
+      },
+      {
+        "name": "Blanchimont",
+        "s": 0.842,
+        "tol": 0.03
+      },
+      {
+        "name": "Bus Stop chicane",
+        "s": 0.947,
+        "tol": 0.015
+      }
+    ]
+  },
+  "suzuka": {
+    "source": "jp-1962",
+    "name": "Suzuka International Racing Course",
+    "shortName": "Suzuka",
+    "country": "Japan",
+    "difficulty": "hard",
+    "direction": "clockwise",
+    "displayRotationDeg": 0,
+    "start": [
+      136.540283,
+      34.843344
+    ],
+    "corners": [
+      {
+        "name": "Turn 1–2",
+        "s": 0.105
+      },
+      {
+        "name": "S Curves",
+        "s": 0.19,
+        "tol": 0.045
+      },
+      {
+        "name": "Dunlop",
+        "s": 0.262,
+        "tol": 0.01
+      },
+      {
+        "name": "Degner 1",
+        "s": 0.355,
+        "tol": 0.01
+      },
+      {
+        "name": "Degner 2",
+        "s": 0.376,
+        "tol": 0.01
+      },
+      {
+        "name": "Hairpin",
+        "s": 0.465,
+        "tol": 0.012
+      },
+      {
+        "name": "Spoon",
+        "s": 0.648
+      },
+      {
+        "name": "130R",
+        "s": 0.82
+      },
+      {
+        "name": "Casio Triangle",
+        "s": 0.9,
+        "tol": 0.025
+      }
+    ]
+  },
+  "monaco": {
+    "source": "mc-1929",
+    "name": "Circuit de Monaco",
+    "shortName": "Monaco",
+    "country": "Monaco",
+    "difficulty": "hard",
+    "direction": "clockwise",
+    "displayRotationDeg": 0,
+    "start": [
+      7.421216,
+      43.735433
+    ],
+    "corners": [
+      {
+        "name": "Sainte-Dévote",
+        "s": 0.055
+      },
+      {
+        "name": "Massenet",
+        "s": 0.219
+      },
+      {
+        "name": "Casino",
+        "s": 0.258,
+        "tol": 0.015
+      },
+      {
+        "name": "Mirabeau",
+        "s": 0.332,
+        "tol": 0.012
+      },
+      {
+        "name": "Grand Hotel Hairpin",
+        "s": 0.367,
+        "tol": 0.01
+      },
+      {
+        "name": "Portier",
+        "s": 0.391,
+        "tol": 0.01
+      },
+      {
+        "name": "Nouvelle Chicane",
+        "s": 0.629
+      },
+      {
+        "name": "Tabac",
+        "s": 0.707
+      },
+      {
+        "name": "Swimming Pool",
+        "s": 0.79,
+        "tol": 0.03
+      },
+      {
+        "name": "La Rascasse",
+        "s": 0.867
+      }
+    ]
+  },
+  "interlagos": {
+    "source": "br-1940",
+    "name": "Autódromo José Carlos Pace (Interlagos)",
+    "shortName": "Interlagos",
+    "country": "Brazil",
+    "difficulty": "medium",
+    "direction": "anticlockwise",
+    "displayRotationDeg": 0,
+    "start": [
+      -46.699905,
+      -23.703744
+    ],
+    "corners": [
+      {
+        "name": "Senna S",
+        "s": 0.086,
+        "tol": 0.015
+      },
+      {
+        "name": "Curva do Sol",
+        "s": 0.133,
+        "tol": 0.01
+      },
+      {
+        "name": "Descida do Lago",
+        "s": 0.324
+      },
+      {
+        "name": "Ferradura",
+        "s": 0.469
+      },
+      {
+        "name": "Laranjinha",
+        "s": 0.535,
+        "tol": 0.01
+      },
+      {
+        "name": "Pinheirinho",
+        "s": 0.566,
+        "tol": 0.01
+      },
+      {
+        "name": "Bico de Pato",
+        "s": 0.633
+      },
+      {
+        "name": "Mergulho",
+        "s": 0.691
+      },
+      {
+        "name": "Junção",
+        "s": 0.75
+      },
+      {
+        "name": "Subida dos Boxes",
+        "s": 0.926
+      }
+    ]
+  }
+}

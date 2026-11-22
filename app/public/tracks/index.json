@@ -1,0 +1,44 @@
+[
+  {
+    "id": "monza",
+    "name": "Autodromo Nazionale Monza",
+    "shortName": "Monza",
+    "country": "Italy",
+    "difficulty": "easy"
+  },
+  {
+    "id": "silverstone",
+    "name": "Silverstone Circuit",
+    "shortName": "Silverstone",
+    "country": "United Kingdom",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spa",
+    "name": "Circuit de Spa-Francorchamps",
+    "shortName": "Spa",
+    "country": "Belgium",
+    "difficulty": "medium"
+  },
+  {
+    "id": "suzuka",
+    "name": "Suzuka International Racing Course",
+    "shortName": "Suzuka",
+    "country": "Japan",
+    "difficulty": "hard"
+  },
+  {
+    "id": "monaco",
+    "name": "Circuit de Monaco",
+    "shortName": "Monaco",
+    "country": "Monaco",
+    "difficulty": "hard"
+  },
+  {
+    "id": "interlagos",
+    "name": "Autódromo José Carlos Pace (Interlagos)",
+    "shortName": "Interlagos",
+    "country": "Brazil",
+    "difficulty": "medium"
+  }
+]
